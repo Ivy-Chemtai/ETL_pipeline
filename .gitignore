@@ -1,0 +1,16 @@
+# Airflow
+logs/
+__pycache__/
+*.log
+
+# Credentials
+credentials.txt
+.env
+
+# Python
+venv/
+.env/
+*.pyc
+
+# OS
+.DS_Store

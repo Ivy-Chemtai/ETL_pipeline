@@ -1,0 +1,3 @@
+airflow:
+  core:
+    load_examples: false
